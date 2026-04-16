@@ -1,0 +1,24 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #01161E;
+    color: #EFF6E0;
+}
+.header {
+    text-align: center;
+    padding: 30px 10px;
+    background: #124559;
+}
+.container {
+    display: flex;
+    justify-content: left;
+    gap: 20px;
+    margin-top: 50px;
+}
+li{
+    background-color: #EFF6E0;
+    font-weight: bold;
+    border-radius:5px ;
+    border: 2px solid #AEC3B0;
+    margin-top: 10px;
+}
